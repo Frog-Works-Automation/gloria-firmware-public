@@ -1,9 +1,9 @@
 # Portenta updater manifest (key=value)
-# Placeholder; will be updated by tooling.
+# Put this file at: ota/portenta_manifest.txt in your public repo
 
-M7=0.0.0
-M4=0.0.0
-M7_URL=
-M4_URL=
-M7_SHA256=
-M4_SHA256=
+M7=v0.1.0
+M4=v0.1.0
+M7_URL=https://github.com/Frog-Works-Automation/gloria-firmware-public/releases/download/v0.1.0/portenta_m7_v0.1.0.bin
+M4_URL=https://github.com/Frog-Works-Automation/gloria-firmware-public/releases/download/v0.1.0/portenta_m4_v0.1.0.bin
+M7_SHA256=582ef150e9fca5880388fcab3eb8c6b526f3e109352a22b74bc0e69d3b2405d4
+M4_SHA256=aeb9bacd8b97c5f7147bfc7bb70283250d0c5eb9fd943f580aaa23f1f4666f90

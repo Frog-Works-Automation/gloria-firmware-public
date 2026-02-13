@@ -1,0 +1,9 @@
+# Portenta updater manifest (key=value)
+# Placeholder; will be updated by tooling.
+
+M7=0.0.0
+M4=0.0.0
+M7_URL=
+M4_URL=
+M7_SHA256=
+M4_SHA256=
